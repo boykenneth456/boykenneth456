@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sean Kenneth A. Sabado</h1>
-<h3 align="center">A Technical Writer and UI/UX Developer</h3>
+<h3 align="center">A Project Manager and Front Developer</h3>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
